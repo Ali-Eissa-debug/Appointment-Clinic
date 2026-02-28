@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>حجز موعد</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="patient">
+
+<div class="container">
+    <h1 style="text-align:center;"> حجز موعد في عيادة الدكتور أحمد جمعه</h1>
+    
+    <label>اسم المريض</label>
+    <input type="text" id="patientName" placeholder="ادخل اسمك">
+
+    <label>اليوم</label>
+    <select id="daySelect">
+        <option>السبت</option>
+        <option>الأحد</option>
+        <option>الاثنين</option>
+        <option>الثلاثاء</option>
+        <option>الأربعاء</option>
+        <option>الخميس</option>
+        <option>الجمعة</option>
+    </select>
+
+    <label>الوقت</label>
+    <select id="timeInput">
+        <option>3:00</option>
+        <option>4:00</option>
+        <option>5:00</option>
+        <option>6:00</option>
+        <option>7:00</option>
+    </select>
+
+    <button id="bookBtn">احجز الآن</button>
+</div>
+
+<div id="toast"></div>
+
+<script src="Patient.js"></script>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>صفحة الدكتور</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="doctor">
+<div class="navbar">
+    <h2>جدول المواعيد</h2>
+    <input type="text" id="searchInput" placeholder="ابحث باسم المريض...">
+</div>
+<div class="table-container">
+    <table id="doctorTable">
+        <thead>
+            <tr>
+                <th>اسم المريض</th>
+                <th>اليوم</th>
+                <th>التاريخ</th>
+                <th>الوقت</th>
+                <th>الدفع</th>
+                <th>إلغاء</th>
+            </tr>
+        </thead>
+        <tbody>
+        </tbody>
+    </table>
+</div>
+
+<div id="toast"></div>
+<audio id="paySound" src="pay.mp3"></audio>
+
+<script src="Doctor.js"></script>
+</body>
+</html>
